@@ -70,6 +70,3 @@ results/                    charts, Excel report, Blender JSON, peak-frame rende
 - Coupling quality and activity flags are set per activity by hand, not detected from the data.
 - One recording per activity and one person, so results show posture risk for these recordings rather than general limits.
 
-## Team
-
-Joel Kuriyen Elias, Anand Sajeev, Abin Koshy Baby and Sai Priyanka Karuparthi. Supervised by Prof. Dr. Tim Weber.
